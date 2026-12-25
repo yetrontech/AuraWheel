@@ -1,11 +1,37 @@
+# AuraWheel Mobile Design
 
-  # AuraWheel Mobile Design
+Figma Make code bundle for the AuraWheel (Campaura) student wellness mobile UI.
 
-  This is a code bundle for AuraWheel Mobile Design. The original project is available at https://www.figma.com/design/AQYSCFSJjBYpKbWBdSlRUY/AuraWheel-Mobile-Design.
+Original design: https://www.figma.com/design/AQYSCFSJjBYpKbWBdSlRUY/AuraWheel-Mobile-Design
 
-  ## Running the code
+## Setup
 
-  Run `npm i` to install the dependencies.
+```bash
+npm install
+```
 
-  Run `npm run dev` to start the development server.
-  
+## Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start Vite dev server (port 3000) |
+| `npm run build` | Typecheck + production build to `build/` |
+| `npm run typecheck` | TypeScript `--noEmit` |
+| `npm run lint` | ESLint |
+| `npm test` | Vitest smoke tests |
+| `npm run preview` | Preview the production build |
+
+## Project layout
+
+```
+src/
+  App.tsx
+  main.tsx
+  index.css
+  components/          # app screens + BottomNav
+    ui/                # shadcn/Radix primitives (bundled from Figma Make)
+    figma/             # Figma Make helpers
+public/                # static assets (favicon)
+```
+
+`src/components/ui` is kept for the Figma Make kit but excluded from `tsc` for now (unused by app screens). ESLint also ignores that folder.
