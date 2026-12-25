@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build
+build/
+dist/
+*.local
+
+# Logs / debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Test / coverage
+coverage/
+*.tsbuildinfo
+
+# Vite
+.vite/
