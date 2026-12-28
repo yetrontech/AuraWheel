@@ -4,6 +4,10 @@ Figma Make code bundle for the AuraWheel (Campaura) student wellness mobile UI.
 
 Original design: https://www.figma.com/design/AQYSCFSJjBYpKbWBdSlRUY/AuraWheel-Mobile-Design
 
+## Docs
+
+- **[KSU Campus-Resident MVP Plan](docs/KSU_MVP_PLAN.md)** — product positioning, KSU pilot scope, phased engineering roadmap mapped to `src/`, validation metrics, and immediate next PRs for the Campaura pivot.
+
 ## Setup
 
 ```bash
