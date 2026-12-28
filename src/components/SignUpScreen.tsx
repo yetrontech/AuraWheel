@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Screen } from '../App';
-import { Sparkles } from 'lucide-react';
+import { CampauraLogo } from './CampauraLogo';
 
 interface SignUpScreenProps {
   onNavigate: (screen: Screen) => void;
@@ -23,12 +23,19 @@ export function SignUpScreen({ onNavigate, onUpdateData, darkMode }: SignUpScree
   return (
     <div className={`h-full ${darkMode ? 'bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900' : 'bg-gradient-to-br from-pink-50 via-purple-50 via-blue-50 to-green-50'} flex flex-col items-center justify-center p-8`}>
       {/* Logo */}
-      <div className="mb-12 text-center">
-        <div className={`inline-flex items-center justify-center w-24 h-24 ${darkMode ? 'bg-gradient-to-br from-indigo-500/40 via-purple-500/40 via-blue-500/40 to-green-500/40' : 'bg-gradient-to-br from-pink-200 via-purple-200 via-blue-200 to-green-200'} rounded-full mb-4 shadow-lg`}>
-          <Sparkles className="w-12 h-12 text-white" />
-        </div>
-        <h1 className={`${darkMode ? 'bg-gradient-to-r from-pink-300 via-purple-300 via-blue-300 to-green-300' : 'bg-gradient-to-r from-pink-400 via-purple-400 via-blue-400 to-green-400'} bg-clip-text text-transparent`}>
-          AuraWheel
+      <div className="mb-12 text-center flex flex-col items-center gap-3">
+        <CampauraLogo size={96} darkMode={darkMode} />
+        <h1
+          className={darkMode ? 'text-gray-200' : 'text-gray-700'}
+          style={{
+            fontFamily: "ui-rounded, 'Nunito Sans', 'Avenir Next', 'Segoe UI', system-ui, sans-serif",
+            fontSize: '1.75rem',
+            fontWeight: 600,
+            letterSpacing: '0.04em',
+            lineHeight: 1.2,
+          }}
+        >
+          Campaura
         </h1>
       </div>
 
