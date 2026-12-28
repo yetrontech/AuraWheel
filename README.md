@@ -1,6 +1,6 @@
-# AuraWheel Mobile Design
+# Campaura Mobile Design
 
-Figma Make code bundle for the AuraWheel (Campaura) student wellness mobile UI.
+Figma Make code bundle for the Campaura student wellness mobile UI (repo: AuraWheel).
 
 Original design: https://www.figma.com/design/AQYSCFSJjBYpKbWBdSlRUY/AuraWheel-Mobile-Design
 
@@ -28,10 +28,10 @@ src/
   App.tsx
   main.tsx
   index.css
-  components/          # app screens + BottomNav
+  components/          # app screens + BottomNav + CampauraLogo
     ui/                # shadcn/Radix primitives (bundled from Figma Make)
     figma/             # Figma Make helpers
-public/                # static assets (favicon)
+public/                # static assets (Campaura logo + favicon)
 ```
 
 `src/components/ui` is kept for the Figma Make kit but excluded from `tsc` for now (unused by app screens). ESLint also ignores that folder.

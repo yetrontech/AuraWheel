@@ -92,7 +92,7 @@ export function ClassScheduleSetupScreen({ onNavigate, onUpdateData, darkMode }:
         </div>
         <h2 className={darkMode ? 'text-purple-300' : 'text-purple-600'}>Add Your Class Schedule</h2>
         <p className={`${darkMode ? 'text-gray-400' : 'text-gray-600'} mt-2`}>
-          This helps AuraWheel detect academic stress patterns.
+          This helps Campaura detect academic stress patterns.
         </p>
       </div>
 

@@ -18,7 +18,7 @@ export function AIAssistantChatScreen({ onNavigate }: AIAssistantChatScreenProps
   const [messages, setMessages] = useState<Message[]>([
     {
       id: '1',
-      text: "Hi! I'm your AuraWheel AI assistant. I'm here to help you understand your emotions and support your wellness journey. How are you feeling today?",
+      text: "Hi! I'm your Campaura AI assistant. I'm here to help you understand your emotions and support your wellness journey. How are you feeling today?",
       sender: 'ai',
     },
   ]);

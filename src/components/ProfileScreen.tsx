@@ -172,7 +172,7 @@ export function ProfileScreen({ onNavigate, userData, darkMode, toggleDarkMode }
 
         {/* Version Info */}
         <div className="text-center pt-4 pb-8">
-          <p className={`text-xs ${darkMode ? 'text-gray-600' : 'text-gray-400'}`}>AuraWheel v1.0.0</p>
+          <p className={`text-xs ${darkMode ? 'text-gray-600' : 'text-gray-400'}`}>Campaura v1.0.0</p>
           <p className={`text-xs ${darkMode ? 'text-gray-600' : 'text-gray-400'} mt-1`}>Made with 💜 for student wellness</p>
         </div>
       </div>

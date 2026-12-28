@@ -14,7 +14,7 @@ export function WelcomeScreen({ onNavigate }: WelcomeScreenProps) {
         <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-pink-200 via-purple-200 to-blue-200 rounded-full shadow-lg">
           <Heart className="w-10 h-10 text-white" />
         </div>
-        <h2 className="text-purple-600">Welcome to AuraWheel</h2>
+        <h2 className="text-purple-600">Welcome to Campaura</h2>
       </div>
 
       {/* Content */}

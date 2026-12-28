@@ -93,7 +93,7 @@ export function PrivacyDataControlScreen({ onNavigate, onUpdateData, darkMode }:
         onClick={handleFinish}
         className={`w-full py-4 ${darkMode ? 'bg-gradient-to-r from-indigo-500/80 via-purple-500/80 to-blue-500/80' : 'bg-gradient-to-r from-pink-300 via-purple-300 to-blue-300'} text-white rounded-3xl shadow-lg hover:shadow-xl transition-all`}
       >
-        Finish & Open AuraWheel
+        Finish & Open Campaura
       </button>
     </div>
   );
